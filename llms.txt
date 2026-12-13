@@ -1,0 +1,12 @@
+# Nikita Biryukov / Никита Бирюков
+> Web developer in Ust-Kamenogorsk, Kazakhstan. Websites, automation and Telegram bots.
+
+## Portfolio
+- [English profile and contact information](https://bnvspace.github.io/en/profile/)
+- [Проекты, опыт и контакты на русском](https://bnvspace.github.io/ru/profile/)
+
+## Selected projects
+- [ACID Tools](https://bnvspace.github.io/en/profile/#acid-tools): Audits a landing page before a visitor ever sees it.
+- [Promo Tools](https://bnvspace.github.io/en/profile/#promo-tools): Migrated a promo-page editor to a new server: deployment, database schema, data import.
+- [HSEHub](https://bnvspace.github.io/en/profile/#hsehub): Industrial safety without the spreadsheets: deadlines, inspections, inspection reports and a regulations assistant.
+- [ZEN Real Property](https://bnvspace.github.io/en/profile/#zen-catalog): An agency site in six languages, a careers section and messenger integrations.

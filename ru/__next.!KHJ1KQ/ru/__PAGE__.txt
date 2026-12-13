@@ -1,0 +1,67 @@
+1:"$Sreact.fragment"
+2:I[1946,["/_next/static/chunks/21cxpyq7dbcfb.js","/_next/static/chunks/2phrgwfdcvnct.js","/_next/static/chunks/1ycw-tucxg_0_.js","/_next/static/chunks/01r1pkgewmdrn.js"],"Startup"]
+3:I[20408,["/_next/static/chunks/21cxpyq7dbcfb.js","/_next/static/chunks/2phrgwfdcvnct.js","/_next/static/chunks/1ycw-tucxg_0_.js","/_next/static/chunks/01r1pkgewmdrn.js"],"Room"]
+4:I[97367,["/_next/static/chunks/0h2qsuyze9ds1.js"],"OutletBoundary"]
+5:"$Sreact.suspense"
+9:I[97367,["/_next/static/chunks/0h2qsuyze9ds1.js"],"ViewportBoundary"]
+a:I[97367,["/_next/static/chunks/0h2qsuyze9ds1.js"],"MetadataBoundary"]
+8:X
+12:X
+12:C
+0:{"buildId":"-jeq1JkzNdMDIwxIeDoDX","data":[{"rsc":["$","$1","c",{"children":[[["$","script",null,{"type":"application/ld+json","dangerouslySetInnerHTML":{"__html":"{\"@context\":\"https://schema.org\",\"@type\":\"ProfilePage\",\"url\":\"https://bnvspace.github.io/ru/\",\"inLanguage\":\"ru\",\"description\":\"Никита Бирюков, веб-разработчик из Усть-Каменогорска. Сайты, автоматизация и Telegram-боты на React, Next.js, Node.js и Python. Проекты, опыт и контакты.\",\"mainEntity\":{\"@type\":\"Person\",\"@id\":\"https://bnvspace.github.io/#nikita\",\"name\":\"Никита Бирюков\",\"alternateName\":\"bnvspace\",\"jobTitle\":\"Веб-разработчик\",\"url\":\"https://bnvspace.github.io/ru/profile/\",\"sameAs\":[\"https://github.com/bnvspace\",\"https://t.me/bnvspace\"],\"homeLocation\":{\"@type\":\"Place\",\"name\":\"Усть-Каменогорск, Казахстан\"}}}"}}],["$","a",null,{"className":"skip-bio","href":"/ru/profile/","children":"Текстовая версия портфолио"}],["$","$L2",null,{"lang":"ru"}],["$","$L3",null,{"lang":"ru"}]],[["$","script","script-0",{"src":"/_next/static/chunks/2phrgwfdcvnct.js","async":true}],["$","script","script-1",{"src":"/_next/static/chunks/1ycw-tucxg_0_.js","async":true}],["$","script","script-2",{"src":"/_next/static/chunks/01r1pkgewmdrn.js","async":true}]],["$","$L4",null,{"children":["$","$5",null,{"name":"Next.MetadataOutlet","children":"$@6"}]}]]}],"isPartial":"$@7","staleTime":"$8","varyParams":null},{"rsc":["$","$1","h",{"children":[null,["$","$L9",null,{"children":[["$","meta","0",{"charSet":"utf-8"}],["$","meta","1",{"name":"viewport","content":"width=device-width, initial-scale=1"}],["$","meta","2",{"name":"theme-color","content":"#0a181a"}]]}],["$","div",null,{"hidden":true,"children":["$","$La",null,{"children":["$","$5",null,{"name":"Next.Metadata","children":[["$","title","0",{"children":"Никита Бирюков — веб-разработчик"}],["$","meta","1",{"name":"description","content":"Никита Бирюков, веб-разработчик из Усть-Каменогорска. Сайты, автоматизация и Telegram-боты на React, Next.js, Node.js и Python. Проекты, опыт и контакты."}],["$","link","2",{"rel":"author","href":"https://github.com/bnvspace"}],["$","meta","3",{"name":"author","content":"Никита Бирюков"}],["$","meta","4",{"name":"robots","content":"index, follow, max-image-preview:large"}],["$","link","5",{"rel":"canonical","href":"https://bnvspace.github.io/ru/"}],["$","link","6",{"rel":"alternate","hrefLang":"ru","href":"https://bnvspace.github.io/ru/"}],["$","link","7",{"rel":"alternate","hrefLang":"en","href":"https://bnvspace.github.io/en/"}],["$","link","8",{"rel":"alternate","hrefLang":"x-default","href":"https://bnvspace.github.io/"}],["$","meta","9",{"property":"og:title","content":"Никита Бирюков — веб-разработчик"}],["$","meta","10",{"property":"og:description","content":"Никита Бирюков, веб-разработчик из Усть-Каменогорска. Сайты, автоматизация и Telegram-боты на React, Next.js, Node.js и Python. Проекты, опыт и контакты."}],["$","meta","11",{"property":"og:url","content":"https://bnvspace.github.io/ru/"}],["$","meta","12",{"property":"og:site_name","content":"bnvspace"}],["$","meta","13",{"property":"og:locale","content":"ru_RU"}],["$","meta","14",{"property":"og:image","content":"https://bnvspace.github.io/room/share.jpg"}],["$","meta","15",{"property":"og:image:width","content":"1200"}],["$","meta","16",{"property":"og:image:height","content":"630"}],["$","meta","17",{"property":"og:image:alt","content":"Никита Бирюков — веб-разработчик"}],["$","meta","18",{"property":"og:locale:alternate","content":"en_US"}],["$","meta","19",{"property":"og:type","content":"website"}],["$","meta","20",{"name":"twitter:card","content":"summary_large_image"}],["$","meta","21",{"name":"twitter:title","content":"Никита Бирюков — веб-разработчик"}],["$","meta","22",{"name":"twitter:description","content":"Никита Бирюков, веб-разработчик из Усть-Каменогорска. Сайты, автоматизация и Telegram-боты на React, Next.js, Node.js и Python. Проекты, опыт и контакты."}],["$","meta","23",{"name":"twitter:image","content":"https://bnvspace.github.io/room/share.jpg"}],["$","meta","24",{"name":"twitter:image:alt","content":"Никита Бирюков — веб-разработчик"}],["$","meta","25",{"name":"twitter:image:width","content":"1200"}],"$Lb","$Lc","$Ld"]}]}]}],"$Le"]}],"isPartial":"$@f","staleTime":"$8","varyParams":null},{"rsc":"$L10","isPartial":"$@11","staleTime":"$8","varyParams":"$12"},{"rsc":"$L13","isPartial":"$@14","staleTime":"$8","varyParams":null},{"rsc":"$L15","isPartial":"$@16","staleTime":"$8","varyParams":"$12"}],"isUpgradeableISRFallback":false,"a":"$@17","rootVaryParams":null,"needsRuntimeRequest":"$@18"}
+19:I[27201,["/_next/static/chunks/0h2qsuyze9ds1.js"],"IconMark"]
+1a:I[39756,["/_next/static/chunks/0h2qsuyze9ds1.js"],"default"]
+1b:I[37457,["/_next/static/chunks/0h2qsuyze9ds1.js"],"default"]
+1d:I[8676,["/_next/static/chunks/21cxpyq7dbcfb.js"],"Providers"]
+:HL["/_next/static/chunks/2d52vmp_aoff7.css","style"]
+:HL["/_next/static/chunks/00c6-65jw9qs5.css","style"]
+6:null
+b:["$","meta","26",{"name":"twitter:image:height","content":"630"}]
+c:["$","link","27",{"rel":"icon","href":"/icon.svg?icon.07106mdhqw-gu.svg","sizes":"any","type":"image/svg+xml"}]
+d:["$","$L19","28",{}]
+e:["$","meta",null,{"name":"next-size-adjust","content":""}]
+10:["$","$1","c",{"children":[null,["$","$L1a",null,{"parallelRouterKey":"children","template":["$","$L1b",null,{}]}]]}]
+1c:T51e,(()=>{
+  const root=document.documentElement;
+  const base="/";
+  const path=location.pathname.replace(/index\.html$/, "");
+  let lang, theme;
+  try { lang=localStorage.getItem("bnv-lang") } catch {}
+  try { theme=sessionStorage.getItem("bnv-light") } catch {}
+  if(path===base){
+    const preferred=(navigator.languages||[navigator.language])
+      .map(tag=>tag.split("-")[0].toLowerCase())
+      .find(code=>code==="ru"||code==="en");
+    const target=lang==="ru"||lang==="en"?lang:(preferred||"en");
+    if(target==="en"){
+      location.replace(base+"en/"+location.search+location.hash);
+      return;
+    }
+  }
+  const hour=new Date().getHours();
+  const dark=theme?theme==="dark":hour<7||hour>=19;
+  root.classList.add("js");
+  root.classList.toggle("dark",dark);
+  if(path===base||path===base+"ru/"||path===base+"en/"){
+    root.dataset.boot="loading";
+    const portrait=matchMedia("(max-aspect-ratio:1/1)").matches;
+    const art=portrait?(dark?"pocket-night":"pocket"):(dark?"night":"studio");
+    const image=document.createElement("link");
+    image.rel="preload";image.as="image";image.fetchPriority="high";
+    image.href=base+"room/"+art+".webp";
+    document.head.appendChild(image);
+    setTimeout(()=>{
+      if(root.dataset.boot==="loading")root.dataset.boot="slow";
+    },18000);
+  }
+})();13:["$","$1","c",{"children":[[["$","link","0",{"rel":"stylesheet","href":"/_next/static/chunks/2d52vmp_aoff7.css","precedence":"next"}],["$","link","1",{"rel":"stylesheet","href":"/_next/static/chunks/00c6-65jw9qs5.css","precedence":"next"}],["$","script","script-0",{"src":"/_next/static/chunks/21cxpyq7dbcfb.js","async":true}]],["$","html",null,{"lang":"ru","className":"geologica_638f1fbb-module__UUZJUW__variable golos_text_a77e0101-module__9K6IHG__variable martian_mono_30e89a9f-module__XsarGa__variable antialiased","suppressHydrationWarning":true,"children":["$","body",null,{"className":"min-h-dvh","children":[["$","script",null,{"dangerouslySetInnerHTML":{"__html":"$1c"}}],["$","$L1d",null,{"lang":"ru","children":["$","$L1a",null,{"parallelRouterKey":"children","template":["$","$L1b",null,{}],"notFound":[[["$","title",null,{"children":"404: This page could not be found."}],["$","div",null,{"style":{"fontFamily":"system-ui,\"Segoe UI\",Roboto,Helvetica,Arial,sans-serif,\"Apple Color Emoji\",\"Segoe UI Emoji\"","height":"100vh","textAlign":"center","display":"flex","flexDirection":"column","alignItems":"center","justifyContent":"center"},"children":["$","div",null,{"children":[["$","style",null,{"dangerouslySetInnerHTML":{"__html":"body{color:#000;background:#fff;margin:0}.next-error-h1{border-right:1px solid rgba(0,0,0,.3)}@media (prefers-color-scheme:dark){body{color:#fff;background:#000}.next-error-h1{border-right:1px solid rgba(255,255,255,.3)}}"}}],["$","h1",null,{"className":"next-error-h1","style":{"display":"inline-block","margin":"0 20px 0 0","padding":"0 23px 0 0","fontSize":24,"fontWeight":500,"verticalAlign":"top","lineHeight":"49px"},"children":404}],["$","div",null,{"style":{"display":"inline-block"},"children":["$","h2",null,{"style":{"fontSize":14,"fontWeight":400,"lineHeight":"49px","margin":0},"children":"This page could not be found."}]}]]}]}]],[]]}]}]]}]}]]}]
+15:["$","$1","c",{"children":[null,["$","$L1a",null,{"parallelRouterKey":"children","template":["$","$L1b",null,{}],"notFound":[[["$","title",null,{"children":"404: This page could not be found."}],["$","div",null,{"style":"$13:props:children:1:props:children:props:children:1:props:children:props:notFound:0:1:props:style","children":["$","div",null,{"children":[["$","style",null,{"dangerouslySetInnerHTML":{"__html":"body{color:#000;background:#fff;margin:0}.next-error-h1{border-right:1px solid rgba(0,0,0,.3)}@media (prefers-color-scheme:dark){body{color:#fff;background:#000}.next-error-h1{border-right:1px solid rgba(255,255,255,.3)}}"}}],["$","h1",null,{"className":"next-error-h1","style":"$13:props:children:1:props:children:props:children:1:props:children:props:notFound:0:1:props:children:props:children:1:props:style","children":404}],["$","div",null,{"style":"$13:props:children:1:props:children:props:children:1:props:children:props:notFound:0:1:props:children:props:children:2:props:style","children":["$","h2",null,{"style":"$13:props:children:1:props:children:props:children:1:props:children:props:notFound:0:1:props:children:props:children:2:props:children:props:style","children":"This page could not be found."}]}]]}]}]],[]]}]]}]
+8:300
+18:true
+8:C
+17:0
+f:"$undefined"
+11:"$undefined"
+14:"$undefined"
+16:"$undefined"
+7:"$undefined"
